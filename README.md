@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/umeshsutihar/leetcode/tree/master/0011-container-with-most-water) |
+| [2139-minimum-moves-to-reach-target-score](https://github.com/umeshsutihar/leetcode/tree/main/2139-minimum-moves-to-reach-target-score/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/umeshsutihar/leetcode/tree/main/0050-powx-n/) | Medium |
 | [0204-count-primes](https://github.com/umeshsutihar/leetcode/tree/main/0204-count-primes/) | Medium |
 | [0268-missing-number](https://github.com/umeshsutihar/leetcode/tree/master/0268-missing-number) |
+| [2139-minimum-moves-to-reach-target-score](https://github.com/umeshsutihar/leetcode/tree/main/2139-minimum-moves-to-reach-target-score/) | Medium |
 | [2965-find-missing-and-repeated-values](https://github.com/umeshsutihar/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Simulation
 | Problem Name | Difficulty |
