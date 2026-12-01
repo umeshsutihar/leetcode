@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/umeshsutihar/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/umeshsutihar/leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/umeshsutihar/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0403-frog-jump](https://github.com/umeshsutihar/leetcode/tree/main/0403-frog-jump/) | Hard |
 | [0493-reverse-pairs](https://github.com/umeshsutihar/leetcode/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/umeshsutihar/leetcode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0594-longest-harmonious-subsequence](https://github.com/umeshsutihar/leetcode/tree/master/0594-longest-harmonious-subsequence) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/umeshsutihar/leetcode/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/umeshsutihar/leetcode/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/umeshsutihar/leetcode/tree/master/0152-maximum-product-subarray) |
+| [0403-frog-jump](https://github.com/umeshsutihar/leetcode/tree/main/0403-frog-jump/) | Hard |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
