@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/umeshsutihar/leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/umeshsutihar/leetcode/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/umeshsutihar/leetcode/tree/master/0875-koko-eating-bananas) |
+| [0983-minimum-cost-for-tickets](https://github.com/umeshsutihar/leetcode/tree/main/0983-minimum-cost-for-tickets/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/umeshsutihar/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/umeshsutihar/leetcode/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/umeshsutihar/leetcode/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/umeshsutihar/leetcode/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/umeshsutihar/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0403-frog-jump](https://github.com/umeshsutihar/leetcode/tree/main/0403-frog-jump/) | Hard |
+| [0983-minimum-cost-for-tickets](https://github.com/umeshsutihar/leetcode/tree/main/0983-minimum-cost-for-tickets/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
