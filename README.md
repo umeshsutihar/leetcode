@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/umeshsutihar/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/umeshsutihar/leetcode/tree/master/0344-reverse-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/umeshsutihar/leetcode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+| [0516-longest-palindromic-subsequence](https://github.com/umeshsutihar/leetcode/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0541-reverse-string-ii](https://github.com/umeshsutihar/leetcode/tree/main/0541-reverse-string-ii/) | Easy |
 | [0796-rotate-string](https://github.com/umeshsutihar/leetcode/tree/main/0796-rotate-string/) | Easy |
 ## Prefix Sum
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/umeshsutihar/leetcode/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/umeshsutihar/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0403-frog-jump](https://github.com/umeshsutihar/leetcode/tree/main/0403-frog-jump/) | Hard |
+| [0516-longest-palindromic-subsequence](https://github.com/umeshsutihar/leetcode/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0983-minimum-cost-for-tickets](https://github.com/umeshsutihar/leetcode/tree/main/0983-minimum-cost-for-tickets/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
