@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/umeshsutihar/leetcode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/umeshsutihar/leetcode/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0541-reverse-string-ii](https://github.com/umeshsutihar/leetcode/tree/main/0541-reverse-string-ii/) | Easy |
+| [0686-repeated-string-match](https://github.com/umeshsutihar/leetcode/tree/main/0686-repeated-string-match/) | Medium |
 | [0796-rotate-string](https://github.com/umeshsutihar/leetcode/tree/main/0796-rotate-string/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -434,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0686-repeated-string-match](https://github.com/umeshsutihar/leetcode/tree/main/0686-repeated-string-match/) | Medium |
 | [0796-rotate-string](https://github.com/umeshsutihar/leetcode/tree/main/0796-rotate-string/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -481,4 +483,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/umeshsutihar/leetcode/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+## Z Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0686-repeated-string-match](https://github.com/umeshsutihar/leetcode/tree/main/0686-repeated-string-match/) | Medium |
+## Knuth–Morris–Pratt Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0686-repeated-string-match](https://github.com/umeshsutihar/leetcode/tree/main/0686-repeated-string-match/) | Medium |
+## Boyer–Moore String-Search Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0686-repeated-string-match](https://github.com/umeshsutihar/leetcode/tree/main/0686-repeated-string-match/) | Medium |
 <!---LeetCode Topics End-->
