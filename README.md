@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/umeshsutihar/leetcode/tree/master/0175-combine-two-tables) |
+| [0177-nth-highest-salary](https://github.com/umeshsutihar/leetcode/tree/main/0177-nth-highest-salary/) | Medium |
 | [0607-sales-person](https://github.com/umeshsutihar/leetcode/tree/main/0607-sales-person/) | Easy |
 | [1045-customers-who-bought-all-products](https://github.com/umeshsutihar/leetcode/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1068-product-sales-analysis-i](https://github.com/umeshsutihar/leetcode/tree/master/1068-product-sales-analysis-i) |
