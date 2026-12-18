@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1045-customers-who-bought-all-products](https://github.com/umeshsutihar/leetcode/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1068-product-sales-analysis-i](https://github.com/umeshsutihar/leetcode/tree/master/1068-product-sales-analysis-i) |
 | [1075-project-employees-i](https://github.com/umeshsutihar/leetcode/tree/main/1075-project-employees-i/) | Easy |
+| [1280-students-and-examinations](https://github.com/umeshsutihar/leetcode/tree/main/1280-students-and-examinations/) | Easy |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/umeshsutihar/leetcode/tree/main/1581-customer-who-visited-but-did-not-make-any-transactions/) | Easy |
 | [1661-average-time-of-process-per-machine](https://github.com/umeshsutihar/leetcode/tree/main/1661-average-time-of-process-per-machine/) | Easy |
 ## Greedy
