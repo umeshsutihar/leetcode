@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0197-rising-temperature](https://github.com/umeshsutihar/leetcode/tree/main/0197-rising-temperature/) | Easy |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/umeshsutihar/leetcode/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0607-sales-person](https://github.com/umeshsutihar/leetcode/tree/main/0607-sales-person/) | Easy |
+| [0620-not-boring-movies](https://github.com/umeshsutihar/leetcode/tree/main/0620-not-boring-movies/) | Easy |
 | [1045-customers-who-bought-all-products](https://github.com/umeshsutihar/leetcode/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1068-product-sales-analysis-i](https://github.com/umeshsutihar/leetcode/tree/master/1068-product-sales-analysis-i) |
 | [1075-project-employees-i](https://github.com/umeshsutihar/leetcode/tree/main/1075-project-employees-i/) | Easy |
