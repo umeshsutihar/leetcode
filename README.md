@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0175-combine-two-tables](https://github.com/umeshsutihar/leetcode/tree/master/0175-combine-two-tables) |
 | [0177-nth-highest-salary](https://github.com/umeshsutihar/leetcode/tree/main/0177-nth-highest-salary/) | Medium |
 | [0197-rising-temperature](https://github.com/umeshsutihar/leetcode/tree/main/0197-rising-temperature/) | Easy |
+| [0550-game-play-analysis-iv](https://github.com/umeshsutihar/leetcode/tree/main/0550-game-play-analysis-iv/) | Medium |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/umeshsutihar/leetcode/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0607-sales-person](https://github.com/umeshsutihar/leetcode/tree/main/0607-sales-person/) | Easy |
 | [0620-not-boring-movies](https://github.com/umeshsutihar/leetcode/tree/main/0620-not-boring-movies/) | Easy |
